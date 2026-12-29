@@ -1,23 +1,34 @@
-# Sourav Sudhakar
+<img src="./sourav-sudhakar.jpg" width="100%" alt="Sourav Sudhakar — Android &amp; Backend Developer">
 
-I’m an MCA student at Presidency University. I build Android, web and desktop apps, with a focus on backend services and data integrity.
+I build Android apps and the services behind them. I’m studying for my MCA at **Presidency University** and looking for an internship in **Android or backend development**.
 
-## [REEL](https://github.com/souravnair15/movie-recommendation) · Movie discovery on the desktop
+[**Connect on LinkedIn ↗**](https://www.linkedin.com/in/sourav-sudhakar-2a99933a8/) &nbsp; · &nbsp; [Browse my repositories](https://github.com/souravnair15?tab=repositories)
 
-REEL lets you browse films by language, genre and year, or search for a title and follow recommendations from its detail page. I used Python and CustomTkinter for the interface and TMDB for movie data.
+## Featured code
 
-- **[Loading posters](https://github.com/souravnair15/movie-recommendation/blob/main/app/image_cache.py)** · Background downloads keep the interface responsive. A memory cache serves repeat views, and a disk cache keeps posters between sessions.
-- **[Finding a film](https://github.com/souravnair15/movie-recommendation/blob/main/app/tmdb_api.py)** · Title search and filtered browsing use different API endpoints. Opening a film fetches cast, trailers and recommendations in one request.
+<table>
+<tr>
+<td width="50%" valign="top">
+<a href="https://github.com/souravnair15/movie-recommendation"><img width="100%" src="./reel.jpg" alt="REEL — desktop movie discovery"></a>
+<p><strong><a href="https://github.com/souravnair15/movie-recommendation">REEL</a></strong> · Python and CustomTkinter</p>
+<p>Find a film by title or browse by language, genre and year. REEL caches posters between sessions and loads new artwork in the background.</p>
+<a href="https://github.com/souravnair15/movie-recommendation/blob/main/app/image_cache.py">Poster cache</a> · <a href="https://github.com/souravnair15/movie-recommendation/blob/main/app/tmdb_api.py">TMDB client</a>
+</td>
+<td width="50%" valign="top">
+<a href="https://github.com/souravnair15/MINI-PROJECT"><img width="100%" src="./python-utilities.jpg" alt="Python Utilities — three command-line tools"></a>
+<p><strong><a href="https://github.com/souravnair15/MINI-PROJECT">Python Utilities</a></strong> · Standard library</p>
+<p>Search a contact book, manage a numbered task list or run a calculation from the terminal. Each tool runs independently with Python alone.</p>
+<a href="https://github.com/souravnair15/contact-book">Contacts</a> · <a href="https://github.com/souravnair15/to-do-list">Tasks</a> · <a href="https://github.com/souravnair15/calculator">Calculator</a>
+</td>
+</tr>
+</table>
 
 ## Team projects
 
-| Project | What we built | Stack |
-| --- | --- | --- |
-| **Stockroom** | An inventory app that rejects requests for unavailable stock and saves each quantity change together with its history. | C#, ASP.NET Core, SQLite, JavaScript |
-| **EduConnect** | An Android app with separate dashboards for students and staff to manage attendance, assignments and file sharing. | Java, Firebase, Node.js |
+**EduConnect** &nbsp; `Android` `Java` `Firebase` `Node.js`  
+Students and staff use different dashboards to share assignments, download files and manage attendance. Firebase handles sign-in, and a Node.js API connects the Android app to campus services.
 
-## [Python utilities](https://github.com/souravnair15/MINI-PROJECT)
+**Stockroom** &nbsp; `C#` `ASP.NET Core` `SQLite` `JavaScript`  
+The inventory system checks available stock before issuing items. It saves the new balance and movement record in one transaction so the count and its history stay in sync.
 
-Three terminal programs for managing contacts, tracking tasks and doing arithmetic. Each runs with the Python standard library.
-
-I’m open to Android and backend development internships. [Connect with me on LinkedIn](https://www.linkedin.com/in/sourav-sudhakar-2a99933a8/).
+[View project screenshots on LinkedIn ↗](https://www.linkedin.com/in/sourav-sudhakar-2a99933a8/)
