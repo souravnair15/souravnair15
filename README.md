@@ -1,10 +1,22 @@
-<img src="./sourav-sudhakar.jpg" width="100%" alt="Sourav Sudhakar — Android &amp; Backend Developer">
+<a href="https://sourav-sudhakar.meanderingchinchilla128.chatgpt.site/"><img src="./sourav-sudhakar.jpg" width="100%" alt="Sourav Sudhakar — Android &amp; Backend Developer"></a>
 
-I build Android apps and the services behind them. I’m studying for my MCA at **Presidency University** and looking for an internship in **Android or backend development**.
+[**Portfolio**](https://sourav-sudhakar.meanderingchinchilla128.chatgpt.site/) &nbsp; · &nbsp; [**Résumé**](https://sourav-sudhakar.meanderingchinchilla128.chatgpt.site/Sourav-Sudhakar-Resume.pdf) &nbsp; · &nbsp; [**LinkedIn**](https://www.linkedin.com/in/sourav-sudhakar-2a99933a8/)
 
-[**Connect on LinkedIn ↗**](https://www.linkedin.com/in/sourav-sudhakar-2a99933a8/) &nbsp; · &nbsp; [Browse my repositories](https://github.com/souravnair15?tab=repositories)
+I build Android apps and REST APIs. I’m pursuing my MCA at **Presidency University** and looking for an **Android or backend internship**.
 
-## Featured code
+<img src="./toolkit.svg" width="100%" alt="Android and Java · C# and ASP.NET Core · Python · SQL and SQLite">
+
+## Team projects
+
+**[EduConnect](https://sourav-sudhakar.meanderingchinchilla128.chatgpt.site/#educonnect) · Android classroom app**  
+I integrated Firebase sign-in and configured access for four roles. Our team tested 28 scenarios across sign-in, attendance, permissions and file downloads. [Switch between teacher and student views](https://sourav-sudhakar.meanderingchinchilla128.chatgpt.site/#educonnect).
+
+**[Stockroom](https://sourav-sudhakar.meanderingchinchilla128.chatgpt.site/#stockroom) · Inventory management**  
+Our ASP.NET Core API checks for stale updates and saves each stock change and its history entry in one SQLite transaction. [Try issuing more stock than is available](https://sourav-sudhakar.meanderingchinchilla128.chatgpt.site/#stockroom).
+
+Both demos run in your browser with sample data.
+
+## Public code
 
 <table>
 <tr>
@@ -13,22 +25,16 @@ I build Android apps and the services behind them. I’m studying for my MCA at 
 <p><strong><a href="https://github.com/souravnair15/movie-recommendation">REEL</a></strong> · Python and CustomTkinter</p>
 <p>Find a film by title or browse by language, genre and year. REEL caches posters between sessions and loads new artwork in the background.</p>
 <a href="https://github.com/souravnair15/movie-recommendation/blob/main/app/image_cache.py">Poster cache</a> · <a href="https://github.com/souravnair15/movie-recommendation/blob/main/app/tmdb_api.py">TMDB client</a>
+<p><a href="https://github.com/souravnair15/movie-recommendation/actions/workflows/tests.yml"><img src="https://github.com/souravnair15/movie-recommendation/actions/workflows/tests.yml/badge.svg?branch=main" alt="REEL test status"></a></p>
 </td>
 <td width="50%" valign="top">
 <a href="https://github.com/souravnair15/MINI-PROJECT"><img width="100%" src="./python-utilities.jpg" alt="Python Utilities — three command-line tools"></a>
 <p><strong><a href="https://github.com/souravnair15/MINI-PROJECT">Python Utilities</a></strong> · Standard library</p>
 <p>Search a contact book, manage a numbered task list or run a calculation from the terminal. Each tool runs independently with Python alone.</p>
 <a href="https://github.com/souravnair15/contact-book">Contacts</a> · <a href="https://github.com/souravnair15/to-do-list">Tasks</a> · <a href="https://github.com/souravnair15/calculator">Calculator</a>
+<p><a href="https://github.com/souravnair15/MINI-PROJECT/actions/workflows/tests.yml"><img src="https://github.com/souravnair15/MINI-PROJECT/actions/workflows/tests.yml/badge.svg?branch=main" alt="Python Utilities test status"></a></p>
 </td>
 </tr>
 </table>
 
-## Team projects
-
-**EduConnect** &nbsp; `Android` `Java` `Firebase` `Node.js`  
-Students and staff use different dashboards to share assignments, download files and manage attendance. Firebase handles sign-in, and a Node.js API connects the Android app to campus services.
-
-**Stockroom** &nbsp; `C#` `ASP.NET Core` `SQLite` `JavaScript`  
-The inventory system checks available stock before issuing items. It saves the new balance and movement record in one transaction so the count and its history stay in sync.
-
-[View project screenshots on LinkedIn ↗](https://www.linkedin.com/in/sourav-sudhakar-2a99933a8/)
+[Browse all repositories](https://github.com/souravnair15?tab=repositories)
