@@ -1,10 +1,10 @@
-<a href="https://sourav-sudhakar.meanderingchinchilla128.chatgpt.site/"><img src="./sourav-sudhakar.jpg" width="100%" alt="Sourav Sudhakar — Android &amp; Backend Developer"></a>
+<a href="https://sourav-sudhakar.meanderingchinchilla128.chatgpt.site/"><img src="./sourav-sudhakar.jpg" width="100%" alt="Sourav Sudhakar — Software Developer · Android &amp; Python"></a>
 
 [**Portfolio**](https://sourav-sudhakar.meanderingchinchilla128.chatgpt.site/) &nbsp; · &nbsp; [**Résumé**](https://sourav-sudhakar.meanderingchinchilla128.chatgpt.site/Sourav-Sudhakar-Resume.pdf) &nbsp; · &nbsp; [**LinkedIn**](https://www.linkedin.com/in/sourav-sudhakar-2a99933a8/)
 
-I build Android apps and REST APIs. I’m pursuing my MCA at **Presidency University** and looking for an **Android or backend internship**.
+I build **Android apps with Java** and **desktop tools with Python**. I’m pursuing my MCA at **Presidency University**, exploring AI and automation, and looking for a software development internship.
 
-<img src="./toolkit.svg" width="100%" alt="Android and Java · C# and ASP.NET Core · Python · SQL and SQLite">
+<img src="./toolkit.svg" width="100%" alt="Android and Java · Python · Firebase · SQL and SQLite">
 
 ## Team projects
 
@@ -12,7 +12,7 @@ I build Android apps and REST APIs. I’m pursuing my MCA at **Presidency Univer
 I integrated Firebase sign-in and configured access for four roles. Our team tested 28 scenarios across sign-in, attendance, permissions and file downloads. [Switch between teacher and student views](https://sourav-sudhakar.meanderingchinchilla128.chatgpt.site/#educonnect).
 
 **[Stockroom](https://sourav-sudhakar.meanderingchinchilla128.chatgpt.site/#stockroom) · Inventory management**  
-Our ASP.NET Core API checks for stale updates and saves each stock change and its history entry in one SQLite transaction. [Try issuing more stock than is available](https://sourav-sudhakar.meanderingchinchilla128.chatgpt.site/#stockroom).
+Our team’s inventory app flags low stock and prevents staff from issuing more items than the store has available. [Try issuing more stock than is available](https://sourav-sudhakar.meanderingchinchilla128.chatgpt.site/#stockroom).
 
 Both demos run in your browser with sample data.
 

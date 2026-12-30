@@ -1,11 +1,11 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 70" width="880" height="70" role="img" aria-labelledby="title">
-<title id="title">Java, Android, C#, ASP.NET Core, Python, SQL and SQLite</title>
+<title id="title">Java, Android, Python, Firebase, SQL and SQLite</title>
 <style>text{font:bold 19px system-ui,sans-serif;fill:#f5f8fb}.wave{animation:pulse 6s ease-in-out infinite}@keyframes pulse{0%,100%{opacity:.5}50%{opacity:1}}@media(prefers-reduced-motion:reduce){.wave{animation:none}}</style>
 <rect width="880" height="70" rx="10" fill="#091b2e"/>
-<path stroke="#2d4558" d="M225 15v40m249-40v40m169-40v40"/>
+<path stroke="#2d4558" d="M225 15v40m198-40v40m220-40v40"/>
 <g class="wave" stroke="#58f1bd" fill="none" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round">
 <g transform="translate(32 20)"><path d="M0 22C0 2 30 2 30 22Z M7 10 3 4 M23 10 27 4"/><path stroke-width="4" d="M8 16v.1m14-.1v.1"/></g>
-<path stroke="#8ac9ff" d="m264 27-8 8 8 8m14-16 8 8-8 8m-4-19-6 22"/>
-<g transform="translate(505 22)" stroke="#fed191"><rect width="30" height="26" rx="4"/><path d="m6 8 5 5-5 5m9 0h8"/></g>
+<path stroke="#8ac9ff" d="m277 27-8 8 8 8m14-16 8 8-8 8m-4-19-6 22"/>
+<g transform="translate(466 22)" stroke="#fed191"><rect width="30" height="26" rx="4"/><path d="m6 8 5 5-5 5m9 0h8"/></g>
 <g transform="translate(672 20)" stroke="#58f1bd"><ellipse cx="13" cy="6" rx="13" ry="5"/><path d="M0 6v18c0 7 26 7 26 0V6M0 15c0 7 26 7 26 0"/></g></g>
-<text x="75" y="42">Android · Java</text><text x="301" y="42">C# · ASP.NET Core</text><text x="548" y="42">Python</text><text x="713" y="42">SQL · SQLite</text></svg>
+<text x="75" y="42">Android · Java</text><text x="311" y="42">Python</text><text x="510" y="42">Firebase</text><text x="713" y="42">SQL · SQLite</text></svg>
