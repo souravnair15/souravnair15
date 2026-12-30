@@ -1,6 +1,6 @@
-<a href="https://sourav-sudhakar.meanderingchinchilla128.chatgpt.site/"><img src="./sourav-sudhakar.jpg" width="100%" alt="Sourav Sudhakar — Software Developer · Android &amp; Python"></a>
+<a href="https://portfolio-2e1c.vercel.app/"><img src="./sourav-sudhakar.jpg" width="100%" alt="Sourav Sudhakar — Software Developer · Android &amp; Python"></a>
 
-[**Portfolio**](https://sourav-sudhakar.meanderingchinchilla128.chatgpt.site/) &nbsp; · &nbsp; [**Résumé**](https://sourav-sudhakar.meanderingchinchilla128.chatgpt.site/Sourav-Sudhakar-Resume.pdf) &nbsp; · &nbsp; [**LinkedIn**](https://www.linkedin.com/in/sourav-sudhakar-2a99933a8/)
+[**Portfolio**](https://portfolio-2e1c.vercel.app/) &nbsp; · &nbsp; [**Résumé**](https://sourav-sudhakar.meanderingchinchilla128.chatgpt.site/Sourav-Sudhakar-Resume.pdf) &nbsp; · &nbsp; [**LinkedIn**](https://www.linkedin.com/in/sourav-sudhakar-2a99933a8/)
 
 I build **Android apps with Java** and **desktop tools with Python**. I’m pursuing my MCA at **Presidency University**, exploring AI and automation, and looking for a software development internship.
 
